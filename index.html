@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <title>BEYOND THE GAME | Music Zone</title>
+  <style>
+    :root { --green:#1ed760; --bg:#101010; --panel:#181818; --muted:#b3b3b3; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; background:linear-gradient(140deg,#101010 0%,#171717 55%,#10251a 100%);
+      color:#fff; font-family:Arial,Helvetica,sans-serif; min-height:100vh;
+    }
+    .wrap { width:min(100% - 32px, 900px); margin:0 auto; padding:34px 0 54px; }
+    header { display:flex; align-items:center; gap:13px; margin-bottom:35px; }
+    .logo { width:42px;height:42px;border-radius:50%;background:var(--green);color:#071b0e;
+      display:grid;place-items:center;font-size:22px;font-weight:900; }
+    .brand { font-size:13px; letter-spacing:2px; color:var(--muted); font-weight:700; }
+    h1 { font-size:clamp(32px,7vw,58px); line-height:.98; margin:0 0 12px; letter-spacing:-2px; }
+    h1 span { color:var(--green); }
+    .intro { color:var(--muted); font-size:16px; line-height:1.6; max-width:620px; }
+    .section-title { margin:34px 0 15px; font-size:20px; }
+    .tracks { display:grid; gap:18px; }
+    .track { background:rgba(30,30,30,.94); border:1px solid #303030; border-radius:16px;
+      padding:18px; box-shadow:0 12px 30px rgba(0,0,0,.2); }
+    .track-top { display:flex; align-items:center; gap:14px; margin-bottom:14px; }
+    .number { color:var(--green); font-size:13px; font-weight:800; }
+    .track h2 { margin:3px 0 4px; font-size:19px; }
+    .artist { color:var(--muted); font-size:14px; }
+    iframe { width:100%; height:152px; border:0; border-radius:12px; display:block; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:13px; }
+    .btn { display:inline-block; text-decoration:none; font-size:13px; font-weight:700;
+      border-radius:999px; padding:11px 16px; }
+    .primary { background:var(--green); color:#071b0e; }
+    .secondary { border:1px solid #666; color:#fff; }
+    .lyrics { margin-top:12px; padding:12px 14px; border-radius:10px; background:#111; border:1px solid #333; }
+    .lyrics summary { color:var(--green); cursor:pointer; font-size:12px; font-weight:800; letter-spacing:1px; }
+    .lyrics p { margin:10px 0 5px; font-size:14px; line-height:1.5; }
+    .lyrics small { color:var(--muted); font-size:11px; }
+    .note { margin-top:28px; padding:16px 18px; border-left:3px solid var(--green);
+      background:#1b1b1b; color:var(--muted); font-size:13px; line-height:1.6; border-radius:8px; }
+    footer { margin-top:34px; text-align:center; color:#888; font-size:11px; letter-spacing:1.5px; }
+    @media (min-width:700px) { .tracks { grid-template-columns:1fr 1fr; } .track:last-child { grid-column:1/-1; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="logo">♫</div>
+      <div class="brand">BEYOND THE GAME<br><span style="color:#fff">MUSIC ZONE</span></div>
+    </header>
+
+    <h1>YOUR SOUNDTRACK.<br><span>YOUR GAME.</span></h1>
+    <p class="intro">Three songs. Three different vibes. Press play, discover the music, and explore the lyrics.</p>
+
+    <h3 class="section-title">TOP 3 SONGS <span style="color:#1ed760">●</span></h3>
+
+    <section class="tracks">
+      <article class="track">
+        <div class="track-top">
+          <div><div class="number">01 / SUMMER VIBES</div>
+            <h2>Summer</h2><div class="artist">Calvin Harris</div></div>
+        </div>
+        <iframe src="https://open.spotify.com/embed/track/7b71WsDLb8gG0cSyDTFAEW?utm_source=generator&theme=0"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <div class="actions">
+          <a class="btn primary" href="https://open.spotify.com/track/7b71WsDLb8gG0cSyDTFAEW" target="_blank" rel="noopener">Listen on Spotify ↗</a>
+          <a class="btn secondary" href="https://music.apple.com/us/song/1681267063" target="_blank" rel="noopener">Full lyrics ↗</a>
+        </div>
+        <details class="lyrics"><summary>LYRICS PREVIEW</summary><p>“When I met you in the summer”</p><small>For the complete lyrics, open the link above.</small></details>
+      </article>
+
+      <article class="track">
+        <div class="track-top">
+          <div><div class="number">02 / SUNSET ENERGY</div>
+            <h2>Lovers on the Sun</h2><div class="artist">David Guetta ft. Sam Martin</div></div>
+        </div>
+        <iframe src="https://open.spotify.com/embed/track/2rgtCOVK2tpfao2VjURn84?utm_source=generator&theme=0"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <div class="actions">
+          <a class="btn primary" href="https://open.spotify.com/track/2rgtCOVK2tpfao2VjURn84" target="_blank" rel="noopener">Listen on Spotify ↗</a>
+          <a class="btn secondary" href="https://music.apple.com/us/song/1734680374" target="_blank" rel="noopener">Full lyrics ↗</a>
+        </div>
+        <details class="lyrics"><summary>LYRICS PREVIEW</summary><p>“We might as well be lovers on the sun”</p><small>For the complete lyrics, open the link above.</small></details>
+      </article>
+
+      <article class="track">
+        <div class="track-top">
+          <div><div class="number">03 / FESTIVAL ANTHEM</div>
+            <h2>High on Life</h2><div class="artist">Martin Garrix ft. Bonn</div></div>
+        </div>
+        <iframe src="https://open.spotify.com/embed/track/4ut5G4rgB1ClpMTMfjoIuy?utm_source=generator&theme=0"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <div class="actions">
+          <a class="btn primary" href="https://open.spotify.com/track/4ut5G4rgB1ClpMTMfjoIuy" target="_blank" rel="noopener">Listen on Spotify ↗</a>
+          <a class="btn secondary" href="https://www.cifraclub.com/martin-garrix/high-on-life/letra/" target="_blank" rel="noopener">Full lyrics ↗</a>
+        </div>
+        <details class="lyrics"><summary>LYRICS PREVIEW</summary><p>“High on life ’til the day we die”</p><small>For the complete lyrics, open the link above.</small></details>
+      </article>
+    </section>
+
+    <div class="note">
+      <strong style="color:#fff">About the lyrics:</strong> Open “LYRICS PREVIEW” under each song to see a short excerpt.
+      Use “Full lyrics” to open an external lyrics page. Full song lyrics are not reproduced here. Spotify playback may require a Spotify account.
+    </div>
+    <footer>BEYOND THE GAME • SCHOOL MAGAZINE</footer>
+  </main>
+</body>
+</html>
